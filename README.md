@@ -5,7 +5,7 @@ Beep boop, a python developer + technical writer working in AI/ML and Data.
 Personal Web - [chenuli-j.me](https://chenuli-j.me) | 
 LinkedIn - [Chenuli Jayasinghe](https://www.linkedin.com/in/chenuli-j/) 
 
-#### Check this out: [Dev Encyclopedia](https://devpedia.dev)
+And a little something to check out: [Dev Encyclopedia](https://devpedia.dev)
 
 Some tools & tech I have worked with (adding it here to make this ReadMe pretty):
 
