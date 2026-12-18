@@ -7,7 +7,7 @@ LinkedIn - [Chenuli Jayasinghe](https://www.linkedin.com/in/chenuli-j/)
 
 And a little something to check out: [Dev Encyclopedia](https://devpedia.dev)
 
-Some tools & tech I have worked with (adding it here to make this ReadMe pretty):
+Some tools & tech I have worked with (adding them here to make this ReadMe pretty):
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?&style=for-the-badge&logo=python&logoColor=yellow)
 ![HTML](https://img.shields.io/badge/-html5-E34F26?&style=for-the-badge&logo=html5&logoColor=white)
